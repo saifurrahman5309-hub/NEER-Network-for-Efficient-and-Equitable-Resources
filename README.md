@@ -66,7 +66,7 @@ The prototype is **not connected to a backend**. It does not provide real authen
 ## Project documentation
 
 - [`deployment/`](./deployment) — the static frontend prototype and its own README (scope, AI disclosure, deploy instructions).
-- [`docs/NEER_Pitch_Deck_v4.pdf`](./docs/NEER_Pitch_Deck_v4.pdf) — the Round 1 Lean Canvas / pitch deck (7 pages: problem, evidence, product, user journey, business model, pilot, and SDG alignment).
+- [`docs/NEER_Pitch_Deck.pdf`](./docs/NEER_Pitch_Deck.pdf) — the Round 1 Lean Canvas / pitch deck (7 pages: problem, evidence, product, user journey, business model, pilot, and SDG alignment). This is the same deck submitted to the competition.
 
 ## License
 
