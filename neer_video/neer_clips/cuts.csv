@@ -1,0 +1,12 @@
+out_name,clip,start,end,crop,note
+scene_hook_1,00_cinematic_sunrise_boats.mp4,0.3,10.2,-,clean dawn boat
+scene_hook_2,03_ctg_fishery_ghat.mp4,6.5,11.5,-,busy ghat; after text overlay
+scene_hook_3,02_bd_boats_aerial.mp4,8,13.5,0.22:0:0.78:1,moored boats; watermark cropped
+scene_record_1,REPLACEMENT_weighing_handover.mp4,6,11,0.075:0.15:0.85:0.85,ledger + scale + fish crates
+scene_match_1,04_bd_fish_auction.mp4,7.5,13.5,0:0.62:1:0.32,basket and hands; faces cropped
+scene_rescue_1,02_hilsa_icing.mp4,3.5,8.5,0:0.50:0.78:0.247,pouring ice; lowered to remove face and bag lettering (verify)
+scene_rescue_2,02_hilsa_icing.mp4,8.5,14,0:0.52:0.78:0.247,fish into ice box; right-side sign cropped (verify)
+scene_sdg_1,02_bd_boats_aerial.mp4,2.5,7.5,0.22:0:0.78:1,wide aerial boat cluster; watermark cropped
+scene_future_1,REPLACEMENT_wide_ghat_yt.mp4,0,5,-,fish stalls opening to crowd; ends before fast pan
+scene_future_2,03_ctg_fishery_ghat.mp4,12,17.7,-,crowd and fish crates
+# scene_match_2: no passing clip yet; use plain dark slide
